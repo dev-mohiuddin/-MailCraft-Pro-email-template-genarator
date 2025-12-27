@@ -1,0 +1,7 @@
+{
+  "name": "MailCraft Pro - Professional Email Generator",
+  "description": "Generate production-grade, table-based HTML email templates with real-time mobile/desktop preview and custom configuration.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
